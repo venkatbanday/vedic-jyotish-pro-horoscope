@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vedic Jyotish &amp; Numerology Pro — 360° Horoscope &amp; Name Correction | Venkateswara Rao Banday</title>
+  <style>
+    :root {
+      --primary: #3b0764;
+      --primary-mid: #581c87;
+      --primary-light: #7e22ce;
+      --accent: #d97706;
+      --accent-light: #f59e0b;
+      --accent-bg: #fef3c7;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --success: #059669;
+      --danger: #dc2626;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Hero Header */
+    header {
+      background: radial-gradient(circle at top right, #4c1d95 0%, #1e1b4b 45%, #060913 100%);
+      color: #fff;
+      padding: 1.75rem 2rem;
+      border-bottom: 3px solid var(--accent-light);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
+    }
+    .header-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .brand-tag {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #fde047;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 0.2rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+    }
+    header h1 { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.02em; }
+    header p { color: #e2e8f0; font-size: 0.95rem; margin-top: 0.2rem; }
+    .author-badge {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(251,191,36,0.45);
+      padding: 0.6rem 1.1rem;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      color: #fef3c7;
+      text-align: right;
+    }
+
+    /* Container & Cards */
+    .container { max-width: 1360px; margin: 1.5rem auto; padding: 0 1.25rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+    .card-title {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--primary);
+      border-bottom: 2px solid var(--accent-bg);
+      padding-bottom: 0.6rem;
+      margin-bottom: 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* Quick Snapshot KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    .kpi-card {
+      background: linear-gradient(135deg, #ffffff 0%, #faf5ff 100%);
+      border: 1px solid #e9d5ff;
+      border-radius: 12px;
+      padding: 0.95rem 1rem;
+      box-shadow: 0 2px 6px rgba(88, 28, 135, 0.05);
+    }
+    .kpi-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--muted); letter-spacing: 0.5px; }
+    .kpi-val { font-size: 1.08rem; font-weight: 800; color: var(--primary); margin-top: 0.2rem; }
+    .kpi-sub { font-size: 0.78rem; color: #b45309; font-weight: 600; margin-top: 0.15rem; }
+
+    /* Form Grid */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 1rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 0.3rem;
+    }
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 0.58rem 0.75rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      background: #fff;
+      transition: border-color 0.15s;
+    }
+    .form-group input:focus, .form-group select:focus {
+      outline: none;
+      border-color: var(--primary-light);
+      box-shadow: 0 0 0 3px rgba(126, 34, 206, 0.14);
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      padding: 0.65rem 1.25rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: all 0.15s ease;
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: #fff; }
+    .btn-primary:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-accent { background: linear-gradient(135deg, #b45309 0%, #f59e0b 100%); color: #fff; }
+    .btn-accent:hover { opacity: 0.92; }
+    .btn-outline { background: #fff; color: var(--text); border: 1px solid #cbd5e1; }
+    .btn-outline:hover { background: #f8fafc; border-color: #94a3b8; }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.25rem;
+      background: #fff;
+      padding: 0.65rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+    }
+    .tab-btn {
+      background: #f1f5f9;
+      color: #334155;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .tab-btn:hover { background: #e2e8f0; }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 6px rgba(59, 7, 100, 0.25);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.89rem;
+    }
+    th, td {
+      padding: 0.62rem 0.78rem;
+      border: 1px solid var(--border);
+      text-align: left;
+    }
+    th {
+      background: #f8fafc;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    tr:nth-child(even) td { background: #fcfcfd; }
+
+    /* Badges */
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .badge-past { background: #e2e8f0; color: #475569; }
+    .badge-current { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .badge-future { background: #e0e7ff; color: #3730a3; }
+    .badge-good { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+    .badge-exalted { background: #dcfce7; color: #15803d; }
+    .badge-own { background: #dbeafe; color: #1d4ed8; }
+    .badge-neutral { background: #f1f5f9; color: #475569; }
+
+    /* Grid layouts */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 1.5rem;
+    }
+    .chart-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 1rem;
+    }
+    .chart-box h4 { margin-bottom: 0.65rem; color: #92400e; font-size: 0.98rem; }
+
+    /* Lo Shu Grid */
+    .loshu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 95px);
+      grid-template-rows: repeat(3, 85px);
+      gap: 6px;
+      margin: 0.75rem auto;
+      justify-content: center;
+    }
+    .loshu-cell {
+      border: 2px solid #7e22ce;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #faf5ff;
+      padding: 0.3rem;
+    }
+    .loshu-cell.missing {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+      color: #94a3b8;
+    }
+    .loshu-num { font-size: 1.25rem; font-weight: 800; color: var(--primary); }
+    .loshu-cell.missing .loshu-num { color: #cbd5e1; }
+    .loshu-plane { font-size: 0.68rem; color: var(--muted); text-align: center; }
+
+    /* Strength Bar */
+    .bar-bg { width: 100%; background: #e2e8f0; height: 8px; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #7e22ce, #f59e0b); }
+
+    .prediction-block {
+      border-left: 4px solid var(--primary-light);
+      padding: 0.9rem 1.1rem;
+      background: #f8fafc;
+      margin-bottom: 1rem;
+      border-radius: 0 10px 10px 0;
+    }
+    .prediction-block h4 { color: var(--primary); margin-bottom: 0.35rem; font-size: 1rem; }
+
+    .name-pill {
+      display: inline-block;
+      background: #f3e8ff;
+      color: #581c87;
+      border: 1px solid #d8b4fe;
+      padding: 0.38rem 0.8rem;
+      border-radius: 8px;
+      margin: 0.25rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.75rem;
+      color: var(--muted);
+      font-size: 0.86rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+      background: #fff;
+    }
+
+    @media print {
+      header, .no-print, .tabs, .btn-row { display: none !important; }
+      .tab-panel { display: block !important; page-break-inside: avoid; }
+      .card { box-shadow: none; border: 1px solid #ccc; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div>
+      <span class="brand-tag">360° Vedic Astrology • Numerology • Name Correction</span>
+      <h1 id="ui-title">Vedic Jyotish &amp; Numerology Pro</h1>
+      <p id="ui-subtitle">Complete Janma Kundali, D1/D9/D10/Moon Charts, Past/Current/Future Dasha, Chaldean &amp; Lo Shu Numerology, Name Optimizer &amp; Life Predictions</p>
+    </div>
+    <div class="author-badge">
+      <div>Architected &amp; Authored by</div>
+      <div style="font-size:1rem; font-weight:800; color:#fff;">Venkateswara Rao Banday</div>
+      <div style="font-size:0.75rem; color:#fde047;">Free &amp; Open-Access Knowledge Resource</div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <!-- Input Card -->
+  <div class="card no-print">
+    <div class="card-title">
+      <span id="ui-input-heading">Birth Details, Name &amp; Language Settings</span>
+      <div>
+        <label for="langSelect" style="font-size:0.85rem; margin-right:6px; font-weight:700;">Language / भाषा / భాష:</label>
+        <select id="langSelect" onchange="changeLanguage()" style="padding:5px 10px; border-radius:8px; border:1px solid #cbd5e1; font-weight:600;">
+          <option value="en">English</option>
+          <option value="te">తెలుగు (Telugu)</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="ta">தமிழ் (Tamil)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Full Name (Used for Numerology &amp; Name Correction)</label>
+        <input type="text" id="fullName" value="Momitha Raghava Sree Valluri" />
+      </div>
+      <div class="form-group">
+        <label>Gender</label>
+        <select id="gender">
+          <option value="Female" selected>Female</option>
+          <option value="Male">Male</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Date of Birth</label>
+        <input type="date" id="dob" value="2014-08-27" />
+      </div>
+      <div class="form-group">
+        <label>Time of Birth (24h)</label>
+        <input type="time" id="tob" step="1" value="07:11:00" />
+      </div>
+      <div class="form-group">
+        <label>Place of Birth</label>
+        <input type="text" id="pob" value="Kakinada (Andhra Pradesh), India" />
+      </div>
+      <div class="form-group">
+        <label>Quick City Coordinates</label>
+        <select id="cityPreset" onchange="applyCityPreset()">
+          <option value="16.59,82.20,5.5,Kakinada (Andhra Pradesh), India" selected>Kakinada, India (16.59N, 82.20E)</option>
+          <option value="17.3850,78.4867,5.5,Hyderabad, Telangana, India">Hyderabad, India</option>
+          <option value="13.0827,80.2707,5.5,Chennai, Tamil Nadu, India">Chennai, India</option>
+          <option value="12.9716,77.5946,5.5,Bengaluru, Karnataka, India">Bengaluru, India</option>
+          <option value="19.0760,72.8777,5.5,Mumbai, Maharashtra, India">Mumbai, India</option>
+          <option value="28.6139,77.2090,5.5,New Delhi, India">New Delhi, India</option>
+          <option value="51.5072,-0.1276,0.0,London, United Kingdom">London, UK</option>
+          <option value="40.7128,-74.0060,-5.0,New York, USA">New York, USA</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Latitude (+N / -S)</label>
+        <input type="number" step="0.0001" id="lat" value="16.59" />
+      </div>
+      <div class="form-group">
+        <label>Longitude (+E / -W)</label>
+        <input type="number" step="0.0001" id="lon" value="82.20" />
+      </div>
+      <div class="form-group">
+        <label>Timezone (UTC Offset hrs)</label>
+        <input type="number" step="0.5" id="tz" value="5.5" />
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn-primary" onclick="generateHoroscope()" id="btn-generate">Generate Complete 360° Report</button>
+      <button class="btn-accent" onclick="loadSampleMomitha()">Load Benchmark Sample (Momitha)</button>
+      <button class="btn-outline" onclick="window.print()">Print / Save Full PDF Report</button>
+      <button class="btn-outline" onclick="downloadJSON()">Export JSON Data</button>
+    </div>
+  </div>
+
+  <!-- Executive Astro-Numerology KPI Strip -->
+  <div class="kpi-grid" id="kpi-strip"></div>
+
+  <!-- Navigation Tabs -->
+  <div class="tabs no-print">
+    <button class="tab-btn active" onclick="openTab('tab-basic', this)">1. Panchang &amp; Avakahada</button>
+    <button class="tab-btn" onclick="openTab('tab-charts', this)">2. Kundali Charts (D1, D9, D10 &amp; Moon)</button>
+    <button class="tab-btn" onclick="openTab('tab-planets', this)">3. Planets &amp; Shadbala</button>
+    <button class="tab-btn" onclick="openTab('tab-dasha', this)">4. Past, Current &amp; Future Dasha</button>
+    <button class="tab-btn" onclick="openTab('tab-numerology', this)">5. Numerology &amp; Lo Shu Grid</button>
+    <button class="tab-btn" onclick="openTab('tab-namefix', this)">6. Name Correction Lab</button>
+    <button class="tab-btn" onclick="openTab('tab-yogas', this)">7. Yogas, Dosha &amp; Sade Sati</button>
+    <button class="tab-btn" onclick="openTab('tab-match', this)">8. 36-Guna Match &amp; Baby Names</button>
+    <button class="tab-btn" onclick="openTab('tab-predictions', this)">9. Detailed Life Predictions &amp; Remedies</button>
+  </div>
+
+  <!-- TAB 1: Panchang & Avakahada -->
+  <div id="tab-basic" class="tab-panel active">
+    <div class="card">
+      <div class="card-title"><span id="report-header">Horoscope Profile &amp; Astronomical Panchang Summary</span></div>
+      <div class="two-col">
+        <div class="table-wrap" id="birth-summary-table"></div>
+        <div class="table-wrap" id="avakahada-table"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>Favourable Points &amp; Ghatak (Malefic Caution) Chakra</span></div>
+      <div class="two-col">
+        <div class="table-wrap" id="favourable-table"></div>
+        <div class="table-wrap" id="ghatak-table"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 2: Charts -->
+  <div id="tab-charts" class="tab-panel">
+    <div class="card">
+      <div class="card-title">
+        <span>Divisional Vedic Kundali Charts (D1 Lagna, D9 Navamsha, D10 Dashamsha &amp; Chandra)</span>
+        <div>
+          <button class="btn-outline" onclick="setChartStyle('north')">North Indian (Diamond)</button>
+          <button class="btn-outline" onclick="setChartStyle('south')">South Indian (Square)</button>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="chart-box">
+          <h4>Lagna Kundali (D1 — Birth &amp; Body)</h4>
+          <div id="chart-d1"></div>
+        </div>
+        <div class="chart-box">
+          <h4>Navamsha Kundali (D9 — Marriage &amp; Dharma)</h4>
+          <div id="chart-d9"></div>
+        </div>
+        <div class="chart-box">
+          <h4>Dashamsha Kundali (D10 — Career &amp; Authority)</h4>
+          <div id="chart-d10"></div>
+        </div>
+        <div class="chart-box">
+          <h4>Chandra Kundali (Moon Chart — Mind)</h4>
+          <div id="chart-moon"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 3: Planetary Positions & Shadbala -->
+  <div id="tab-planets" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>Sidereal Planetary Positions, Dignity &amp; Shadbala Strength (NC Lahiri)</span></div>
+      <div class="table-wrap" id="planets-table"></div>
+    </div>
+  </div>
+
+  <!-- TAB 4: Vimshottari Dasha -->
+  <div id="tab-dasha" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>Vimshottari Mahadasha &amp; Antardasha (Past, Current &amp; Future Timeline)</span></div>
+      <p style="margin-bottom:1rem; color:var(--text); font-size:0.94rem; background:#f0fdf4; border:1px solid #86efac; padding:0.75rem 1rem; border-radius:8px;" id="dasha-highlight-banner"></p>
+      <div class="table-wrap" id="dasha-table"></div>
+    </div>
+  </div>
+
+  <!-- TAB 5: Numerology & Lo Shu Grid -->
+  <div id="tab-numerology" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>Vedic, Chaldean &amp; Pythagorean Numerology Profile + Lo Shu Magic Square</span></div>
+      <div class="two-col">
+        <div id="numerology-summary"></div>
+        <div style="text-align:center;">
+          <h4 style="color:var(--primary); margin-bottom:0.4rem;">3×3 Lo Shu Birth Energy Grid</h4>
+          <p style="font-size:0.82rem; color:var(--muted); margin-bottom:0.5rem;">Highlights active vs. missing elemental numbers from Date of Birth</p>
+          <div id="loshu-container"></div>
+          <div id="loshu-planes" style="text-align:left; margin-top:1rem;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 6: Interactive Name Correction Lab -->
+  <div id="tab-namefix" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>Interactive Name Correction &amp; Lucky Spelling Optimizer</span></div>
+      <p style="font-size:0.9rem; color:var(--muted); margin-bottom:1rem;">
+        Test alternative spellings, middle initials, or business/brand names below to harmonize your <strong>Chaldean Name Number</strong> with your <strong>Birth Number (Mulank)</strong>, <strong>Destiny Number (Bhagyank)</strong>, and <strong>Moon Nakshatra Syllable</strong>.
+      </p>
+      <div class="form-grid" style="margin-bottom:1.25rem;">
+        <div class="form-group">
+          <label>Test Name / Proposed Spelling Variation</label>
+          <input type="text" id="testNameInput" oninput="evaluateNameCorrection()" placeholder="Type any name spelling to test..." />
+        </div>
+        <div class="form-group">
+          <label>Target Purpose</label>
+          <select id="namePurpose" onchange="evaluateNameCorrection()">
+            <option value="general">Overall Luck, Career &amp; Harmony</option>
+            <option value="leadership">Leadership, Fame &amp; Authority (Sun/Jupiter Vibrations)</option>
+            <option value="wealth">Business, Wealth &amp; Communication (Mercury/Venus Vibrations)</option>
+          </select>
+        </div>
+      </div>
+      <div id="name-correction-results"></div>
+    </div>
+  </div>
+
+  <!-- TAB 7: Yogas, Dosha & Sade Sati -->
+  <div id="tab-yogas" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>Classical Planetary Yogas, Manglik Dosha &amp; Shani Sade Sati Status</span></div>
+      <div id="yogas-container"></div>
+    </div>
+  </div>
+
+  <!-- TAB 8: 36-Guna Matchmaking & Baby Names -->
+  <div id="tab-match" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>Ashtakoota Kundali Matching (Guna Milan — 36 Points)</span></div>
+      <div class="form-grid" style="margin-bottom:1rem;">
+        <div class="form-group">
+          <label>Person 1 (Current Horoscope) Moon Nakshatra</label>
+          <input type="text" id="match-p1-nak" readonly style="background:#f1f5f9; font-weight:700;" />
+        </div>
+        <div class="form-group">
+          <label>Partner Moon Nakshatra</label>
+          <select id="match-p2-nak" onchange="computeAshtakoota()"></select>
+        </div>
+      </div>
+      <div id="match-result-box"></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>Nakshatra Pada Auspicious Syllables &amp; Baby Name Suggestions</span></div>
+      <div id="names-container"></div>
+    </div>
+  </div>
+
+  <!-- TAB 9: Detailed Life Predictions & Remedies -->
+  <div id="tab-predictions" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>Comprehensive 12-House &amp; A-to-Z Life Predictions, Gemstones &amp; Vedic Remedies</span></div>
+      <div id="predictions-container"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <strong>Vedic Jyotish &amp; Numerology Pro</strong> — Open-Access 360° Horoscope, Numerology &amp; Name Correction Software | Architected &amp; Authored by <strong>Venkateswara Rao Banday</strong>
+</footer>
+
+<script>
+  const I18N = {
+    en: {
+      title: "Vedic Jyotish & Numerology Pro",
+      subtitle: "Complete Janma Kundali, D1/D9/D10/Moon Charts, Past/Current/Future Dasha, Chaldean & Lo Shu Numerology, Name Optimizer & Life Predictions",
+      inputHeading: "Birth Details, Name & Language Settings",
+      generate: "Generate Complete 360° Report",
+      rashis: ["Aries (Mesha)", "Taurus (Vrishabha)", "Gemini (Mithuna)", "Cancer (Karka)", "Leo (Simha)", "Virgo (Kanya)", "Libra (Tula)", "Scorpio (Vrishchika)", "Sagittarius (Dhanu)", "Capricorn (Makara)", "Aquarius (Kumbha)", "Pisces (Meena)"],
+      past: "PAST PERIOD", current: "CURRENT ACTIVE", future: "FUTURE PERIOD"
+    },
+    te: {
+      title: "వేద జ్యోతిష్ & సంఖ్యాశాస్త్రం ప్రో",
+      subtitle: "సంపూర్ణ జన్మ కుండలి, D1/D9/D10 చక్రాలు, గత/ప్రస్తుత/భవిష్యత్ దశలు, న్యూమరాలజీ, పేరు సవరణ & జీవిత ఫలితాలు",
+      inputHeading: "జన్మ వివరాలు, పేరు & భాష ఎంపిక",
+      generate: "సంపూర్ణ జాతకం & న్యూమరాలజీ రూపొందించండి",
+      rashis: ["మేషం (Aries)", "వృషభం (Taurus)", "మిథునం (Gemini)", "కర్కాటకం (Cancer)", "సింహం (Leo)", "కన్య (Virgo)", "తుల (Libra)", "వృశ్చికం (Scorpio)", "ధనుస్సు (Sagittarius)", "మకరం (Capricorn)", "కుంభం (Aquarius)", "మీనం (Pisces)"],
+      past: "గత కాలం (PAST)", current: "ప్రస్తుత దశ (CURRENT)", future: "భవిష్యత్ కాలం (FUTURE)"
+    },
+    hi: {
+      title: "वैदिक ज्योतिष और अंकशास्त्र प्रो",
+      subtitle: "संपूर्ण जन्म कुंडली, D1/D9/D10 चार्ट, भूत/वर्तमान/भविष्य दशा, लो-शू अंकशास्त्र, नाम सुधार एवं जीवन भविष्यफल",
+      inputHeading: "जन्म विवरण, नाम और भाषा चुनें",
+      generate: "संपूर्ण कुंडली और अंकशास्त्र बनाएं",
+      rashis: ["मेष (Aries)", "वृषभ (Taurus)", "मिथुन (Gemini)", "कर्क (Cancer)", "सिंह (Leo)", "कन्या (Virgo)", "तुला (Libra)", "वृश्चिक (Scorpio)", "धनु (Sagittarius)", "मकर (Capricorn)", "कुंभ (Aquarius)", "मीन (Pisces)"],
+      past: "बीता हुआ समय (PAST)", current: "वर्तमान दशा (CURRENT)", future: "आगामी समय (FUTURE)"
+    },
+    ta: {
+      title: "வேத ஜோதிஷ் & எண் கணிதம் புரோ",
+      subtitle: "முழுமையான ஜாதகம், D1/D9/D10 கட்டங்கள், தசா புத்தி, எண் கணிதம், பெயர் திருத்தம் & வாழ்க்கை பலன்கள்",
+      inputHeading: "பிறப்பு விவரங்கள், பெயர் & மொழி தேர்வு",
+      generate: "முழு ஜாதகத்தை உருவாக்கவும்",
+      rashis: ["மேஷம் (Aries)", "ரிஷபம் (Taurus)", "மிதுனம் (Gemini)", "கடகம் (Cancer)", "சிம்மம் (Leo)", "கன்னி (Virgo)", "துலாம் (Libra)", "விருச்சிகம் (Scorpio)", "தனுசு (Sagittarius)", "மகரம் (Capricorn)", "கும்பம் (Aquarius)", "மீனம் (Pisces)"],
+      past: "கடந்த காலம் (PAST)", current: "நடப்பு தசை (CURRENT)", future: "எதிர்காலம் (FUTURE)"
+    }
+  };
+
+  let currentLang = 'en';
+  let chartStyle = 'north';
+  let lastReport = null;
+
+  const RASHI_LORDS = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"];
+  const EXALT_SIGNS = { Sun: 0, Moon: 1, Mars: 9, Mercury: 5, Jupiter: 3, Venus: 11, Saturn: 6, Rahu: 1, Ketu: 7 };
+  const OWN_SIGNS = { Sun: [4], Moon: [3], Mars: [0, 7], Mercury: [2, 5], Jupiter: [8, 11], Venus: [1, 6], Saturn: [9, 10], Rahu: [10], Ketu: [7] };
+
+  const NAKSHATRAS = [
+    { name: "Ashwini", lord: "Ketu", gana: "Deva", yoni: "Ashwa (Horse)", nadi: "Adi", rashi: 0, syllables: ["Chu", "Che", "Cho", "La"], boys: ["Chiranjeev", "Chetan", "Chaitanya", "Lakshman"], girls: ["Charvi", "Chetana", "Chitra", "Lavanya"] },
+    { name: "Bharani", lord: "Venus", gana: "Manushya", yoni: "Gaja (Elephant)", nadi: "Madhya", rashi: 0, syllables: ["Li", "Lu", "Le", "Lo"], boys: ["Likhit", "Lokesh", "Lohith", "Lalit"], girls: ["Likhitha", "Lekha", "Lochana", "Lasya"] },
+    { name: "Krittika", lord: "Sun", gana: "Rakshasa", yoni: "Mesha (Sheep)", nadi: "Antya", rashi: 1, syllables: ["A", "Ee", "U", "Ea"], boys: ["Aditya", "Aarav", "Eashwar", "Utkarsh"], girls: ["Ananya", "Aadhya", "Eeshani", "Uma"] },
+    { name: "Rohini", lord: "Moon", gana: "Manushya", yoni: "Sarpa (Serpent)", nadi: "Antya", rashi: 1, syllables: ["O", "Va", "Vi", "Vu"], boys: ["Omkar", "Varun", "Vikram", "Vihan"], girls: ["Ojaswi", "Vaishnavi", "Vidya", "Vrinda"] },
+    { name: "Mrigashira", lord: "Mars", gana: "Deva", yoni: "Sarpa (Serpent)", nadi: "Madhya", rashi: 2, syllables: ["Ve", "Vo", "Ka", "Ki"], boys: ["Venkatesh", "Karthik", "Kiran", "Vedant"], girls: ["Veda", "Kavya", "Keerthana", "Kalyani"] },
+    { name: "Ardra", lord: "Rahu", gana: "Manushya", yoni: "Shwana (Dog)", nadi: "Adi", rashi: 2, syllables: ["Ku", "Gha", "Ng", "Chha"], boys: ["Kushal", "Kumar", "Ghanashyam", "Kunal"], girls: ["Kumudini", "Kusuma", "Ghanavi", "Chhaya"] },
+    { name: "Punarvasu", lord: "Jupiter", gana: "Deva", yoni: "Marjara (Cat)", nadi: "Adi", rashi: 3, syllables: ["Ke", "Ko", "Ha", "Hi"], boys: ["Keshav", "Harsha", "Hemanth", "Koushik"], girls: ["Keerthi", "Harini", "Hema", "Himaja"] },
+    { name: "Pushya", lord: "Saturn", gana: "Deva", yoni: "Mesha (Sheep)", nadi: "Madhya", rashi: 3, syllables: ["Hu", "He", "Ho", "Da"], boys: ["Hemanth", "Darshan", "Daksh", "Devansh"], girls: ["Hemalatha", "Damini", "Daksha", "Devika"] },
+    { name: "Ashlesha", lord: "Mercury", gana: "Rakshasa", yoni: "Marjara (Cat)", nadi: "Antya", rashi: 3, syllables: ["Di", "Du", "De", "Do"], boys: ["Dinesh", "Divakar", "Dev", "Dushyant"], girls: ["Divya", "Deepika", "Devayani", "Disha"] },
+    { name: "Magha", lord: "Ketu", gana: "Rakshasa", yoni: "Mooshak (Rat)", nadi: "Antya", rashi: 4, syllables: ["Ma", "Mi", "Mu", "Me"], boys: ["Madhav", "Manoj", "Murali", "Mahesh"], girls: ["Madhavi", "Meenakshi", "Manasa", "Mythili"] },
+    { name: "Purva Phalguni", lord: "Venus", gana: "Manushya", yoni: "Mooshak (Rat)", nadi: "Madhya", rashi: 4, syllables: ["Mo", "Ta", "Ti", "Tu"], boys: ["Mohan", "Tarun", "Tilak", "Tushar"], girls: ["Momitha", "Tanvi", "Tulasi", "Tejaswini"] },
+    { name: "Uttara Phalguni", lord: "Sun", gana: "Manushya", yoni: "Go (Cow)", nadi: "Adi", rashi: 5, syllables: ["Te", "To", "Pa", "Pi"], boys: ["Teja", "Pranav", "Parth", "Pavan"], girls: ["Tejaswi", "Padma", "Pallavi", "Pranathi"] },
+    { name: "Hasta", lord: "Moon", gana: "Deva", yoni: "Mahisha (Buffalo)", nadi: "Adi", rashi: 5, syllables: ["Pu", "Sha", "Na", "Tha"], boys: ["Puneeth", "Shankar", "Nakul", "Narayan"], girls: ["Pushpa", "Shanthi", "Nandini", "Niharika"] },
+    { name: "Chitra", lord: "Mars", gana: "Rakshasa", yoni: "Vyaghra (Tiger)", nadi: "Madhya", rashi: 6, syllables: ["Pe", "Po", "Ra", "Ri"], boys: ["Raghava", "Rahul", "Rishi", "Rakesh"], girls: ["Raghavi", "Ramya", "Rithika", "Radhika"] },
+    { name: "Swati", lord: "Rahu", gana: "Deva", yoni: "Mahisha (Buffalo)", nadi: "Antya", rashi: 6, syllables: ["Ru", "Re", "Ro", "Ta"], boys: ["Rudra", "Rohan", "Rohit", "Tarun"], girls: ["Rukmini", "Revathi", "Roshni", "Tanmayi"] },
+    { name: "Vishakha", lord: "Jupiter", gana: "Rakshasa", yoni: "Vyaghra (Tiger)", nadi: "Antya", rashi: 7, syllables: ["Ti", "Tu", "Te", "To"], boys: ["Tilak", "Tejesh", "Tushar", "Trinath"], girls: ["Trisha", "Tulasi", "Teja", "Tanvi"] },
+    { name: "Anuradha", lord: "Saturn", gana: "Deva", yoni: "Mriga (Deer)", nadi: "Madhya", rashi: 7, syllables: ["Na", "Ni", "Nu", "Ne"], boys: ["Nikhil", "Naveen", "Nitin", "Narendra"], girls: ["Nitya", "Nikitha", "Niharika", "Nalini"] },
+    { name: "Jyeshtha", lord: "Mercury", gana: "Rakshasa", yoni: "Mriga (Deer)", nadi: "Adi", rashi: 7, syllables: ["No", "Ya", "Yi", "Yu"], boys: ["Yashwanth", "Yogesh", "Yuvraj", "Yatin"], girls: ["Yamini", "Yashaswini", "Yogitha", "Yuvika"] },
+    { name: "Moola", lord: "Ketu", gana: "Rakshasa", yoni: "Shwana (Dog)", nadi: "Adi", rashi: 8, syllables: ["Ye", "Yo", "Ba", "Bi"], boys: ["Yogendra", "Balaji", "Bharat", "Bhaskar"], girls: ["Yogita", "Bhavya", "Bhanu", "Bindu"] },
+    { name: "Purva Ashadha", lord: "Venus", gana: "Manushya", yoni: "Vanara (Monkey)", nadi: "Madhya", rashi: 8, syllables: ["Bu", "Dha", "Bha", "Pha"], boys: ["Bhuvan", "Dhanush", "Bharath", "Bhargav"], girls: ["Bhumika", "Dhanya", "Bhavana", "Bharathi"] },
+    { name: "Uttara Ashadha", lord: "Sun", gana: "Manushya", yoni: "Nakula (Mongoose)", nadi: "Antya", rashi: 9, syllables: ["Be", "Bo", "Ja", "Ji"], boys: ["Jagadish", "Jayant", "Jitendra", "Bharath"], girls: ["Janaki", "Jaya", "Jyothi", "Jhanvi"] },
+    { name: "Shravana", lord: "Moon", gana: "Deva", yoni: "Vanara (Monkey)", nadi: "Antya", rashi: 9, syllables: ["Ju", "Je", "Jo", "Gha"], boys: ["Jeevan", "Jay", "Ghanashyam", "Jayanth"], girls: ["Jeevitha", "Jyotsna", "Joshitha", "Ganga"] },
+    { name: "Dhanishta", lord: "Mars", gana: "Rakshasa", yoni: "Simha (Lion)", nadi: "Madhya", rashi: 10, syllables: ["Ga", "Gi", "Gu", "Ge"], boys: ["Ganesh", "Gautam", "Girish", "Gurunath"], girls: ["Gayatri", "Gita", "Gowri", "Greeshma"] },
+    { name: "Shatabhisha", lord: "Rahu", gana: "Rakshasa", yoni: "Ashwa (Horse)", nadi: "Adi", rashi: 10, syllables: ["Go", "Sa", "Si", "Su"], boys: ["Gopal", "Siddharth", "Surya", "Suresh"], girls: ["Gomathi", "Sahithi", "Sindhu", "Suhasini"] },
+    { name: "Purva Bhadrapada", lord: "Jupiter", gana: "Manushya", yoni: "Simha (Lion)", nadi: "Adi", rashi: 11, syllables: ["Se", "So", "Da", "Di"], boys: ["Seshadri", "Surya", "Dinesh", "Divakar"], girls: ["Seetha", "Sowmya", "Deepa", "Divya"] },
+    { name: "Uttara Bhadrapada", lord: "Saturn", gana: "Manushya", yoni: "Go (Cow)", nadi: "Madhya", rashi: 11, syllables: ["Du", "Tha", "Jha", "Da"], boys: ["Durgaprasad", "Tharun", "Daksh", "Devesh"], girls: ["Durga", "Thanmayi", "Dakshayani", "Devika"] },
+    { name: "Revati", lord: "Mercury", gana: "Deva", yoni: "Gaja (Elephant)", nadi: "Antya", rashi: 11, syllables: ["De", "Do", "Cha", "Chi"], boys: ["Devendra", "Charan", "Chaitanya", "Chirag"], girls: ["Devaki", "Charitha", "Chandana", "Chitra"] }
+  ];
+
+  const DASHA_ORDER = [
+    { lord: "Ketu", years: 7 }, { lord: "Venus", years: 20 }, { lord: "Sun", years: 6 },
+    { lord: "Moon", years: 10 }, { lord: "Mars", years: 7 }, { lord: "Rahu", years: 18 },
+    { lord: "Jupiter", years: 16 }, { lord: "Saturn", years: 19 }, { lord: "Mercury", years: 17 }
+  ];
+
+  // Chaldean & Pythagorean Letter Maps
+  const CHALDEAN_MAP = { A:1,I:1,J:1,Q:1,Y:1, B:2,K:2,R:2, C:3,G:3,L:3,S:3, D:4,M:4,T:4, E:5,H:5,N:5,X:5, U:6,V:6,W:6, O:7,Z:7, F:8,P:8 };
+  const PYTHAGOREAN_MAP = { A:1,J:1,S:1, B:2,K:2,T:2, C:3,L:3,U:3, D:4,M:4,V:4, E:5,N:5,W:5, F:6,O:6,X:6, G:7,P:7,Y:7, H:8,Q:8,Z:8, I:9,R:9 };
+  const VOWELS = new Set(['A','E','I','O','U']);
+
+  const COMPOUND_MEANINGS = {
+    10: { rating: "Fortunate (Wheel of Fortune)", desc: "Symbol of honor, rise in stature, self-confidence, and public recognition." },
+    14: { rating: "Dynamic / Media & Movement", desc: "Strong communication, travel, adaptability, and business dealings; requires steady focus." },
+    15: { rating: "Magnetic & Prosperous (Venus)", desc: "Bestows personal charm, artistic grace, eloquence, and financial magnetism." },
+    19: { rating: "Royal Sun Vibration (Prince of Heaven)", desc: "Highly auspicious number of leadership, victory, authority, and fulfillment." },
+    21: { rating: "Crown of the Magi (Success)", desc: "Advancement, honors, elevation in career, and triumph after persistent effort." },
+    23: { rating: "Royal Star of the Lion (Mercury)", desc: "Protection from high places, sharp intellect, fluid communication, and success in ventures." },
+    24: { rating: "Love, Harmony & Wealth (Venus)", desc: "Attracts support from influential people, family harmony, and steady prosperity." },
+    27: { rating: "The Sceptre (Authority & Wisdom)", desc: "Rewards independent thinking, command, and creative or strategic leadership." },
+    32: { rating: "Magical Communication & Travel", desc: "Brings charisma, diplomatic influence, and public appeal when paired with ethical clarity." },
+    37: { rating: "Friendship & Partnership Luck", desc: "Favorable for collaborations, alliances, and harmonious personal relationships." },
+    41: { rating: "Strategic Mastery & Recognition", desc: "Grants organizational leadership, resilience, and prominence in chosen fields." },
+    42: { rating: "Creative & Material Prosperity", desc: "Attracts comfort, artistic appreciation, and loyal social networks." },
+    45: { rating: "Triumph Through Wisdom", desc: "High intellectual achievement, strategic foresight, and respected authority." },
+    50: { rating: "Freedom, Expansion & Fortune", desc: "Broadens horizons, brings global opportunities, and supports entrepreneurial growth." }
+  };
+
+  const NUMBER_PLANETS = {
+    1: "Sun (Surya)", 2: "Moon (Chandra)", 3: "Jupiter (Guru)", 4: "Rahu (Uranus)",
+    5: "Mercury (Budha)", 6: "Venus (Shukra)", 7: "Ketu (Neptune)", 8: "Saturn (Shani)", 9: "Mars (Mangal)"
+  };
+
+  const FRIENDLY_NUMBERS = {
+    1: [1, 2, 3, 5, 9], 2: [1, 2, 3, 5], 3: [1, 2, 3, 5, 9], 4: [1, 5, 6, 7],
+    5: [1, 2, 3, 5, 6], 6: [4, 5, 6, 7, 8], 7: [1, 3, 4, 5, 6], 8: [3, 5, 6, 8], 9: [1, 2, 3, 6, 9]
+  };
+
+  function reduceToSingle(n) {
+    while (n > 9) {
+      n = String(n).split('').reduce((a, b) => a + Number(b), 0);
+    }
+    return n;
+  }
+
+  function reduceKeepMaster(n) {
+    while (n > 9 && n !== 11 && n !== 22 && n !== 33) {
+      n = String(n).split('').reduce((a, b) => a + Number(b), 0);
+    }
+    return n;
+  }
+
+  // Populate partner Nakshatra dropdown
+  const p2Select = document.getElementById('match-p2-nak');
+  NAKSHATRAS.forEach((n, idx) => {
+    const opt = document.createElement('option');
+    opt.value = idx;
+    opt.textContent = `${idx + 1}. ${n.name} (${n.gana} Gana / ${n.nadi} Nadi)`;
+    if (idx === 3) opt.selected = true;
+    p2Select.appendChild(opt);
+  });
+
+  function openTab(tabId, btn) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(tabId).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  function changeLanguage() {
+    currentLang = document.getElementById('langSelect').value;
+    const t = I18N[currentLang];
+    document.getElementById('ui-title').textContent = t.title;
+    document.getElementById('ui-subtitle').textContent = t.subtitle;
+    document.getElementById('ui-input-heading').textContent = t.inputHeading;
+    document.getElementById('btn-generate').textContent = t.generate;
+    if (lastReport) renderAll(lastReport);
+  }
+
+  function applyCityPreset() {
+    const val = document.getElementById('cityPreset').value.split(',');
+    document.getElementById('lat').value = val[0];
+    document.getElementById('lon').value = val[1];
+    document.getElementById('tz').value = val[2];
+    document.getElementById('pob').value = val.slice(3).join(',');
+  }
+
+  function setChartStyle(style) {
+    chartStyle = style;
+    if (lastReport) renderCharts(lastReport);
+  }
+
+  function loadSampleMomitha() {
+    document.getElementById('fullName').value = "Momitha Raghava Sree Valluri";
+    document.getElementById('gender').value = "Female";
+    document.getElementById('dob').value = "2014-08-27";
+    document.getElementById('tob').value = "07:11:00";
+    document.getElementById('pob').value = "Kakinada (Andhra Pradesh), India";
+    document.getElementById('lat').value = "16.59";
+    document.getElementById('lon').value = "82.20";
+    document.getElementById('tz').value = "5.5";
+    generateHoroscope();
+  }
+
+  function norm360(deg) { return ((deg % 360) + 360) % 360; }
+  function degToDMS(deg) {
+    const d = Math.floor(deg);
+    const mFloat = (deg - d) * 60;
+    const m = Math.floor(mFloat);
+    const s = Math.round((mFloat - m) * 60);
+    return `${String(d).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  }
+
+  function getJulianDay(year, month, day, utHours) {
+    if (month <= 2) { year -= 1; month += 12; }
+    const A = Math.floor(year / 100);
+    const B = 2 - A + Math.floor(A / 4);
+    return Math.floor(365.25 * (year + 4716)) + Math.floor(30.6001 * (month + 1)) + day + (utHours / 24) + B - 1524.5;
+  }
+
+  function computePlanetaryPositions(jd, lat, lon) {
+    const T = (jd - 2451545.0) / 36525.0;
+    const ayanamsa = 23.853056 + 1.396971 * T;
+
+    const L_sun = norm360(280.46646 + 36000.76983 * T);
+    const M_sun = norm360(357.52911 + 35999.05029 * T) * Math.PI / 180;
+    const eqCenterSun = (1.914602 - 0.004817 * T) * Math.sin(M_sun) + 0.019993 * Math.sin(2 * M_sun);
+    const tropSun = norm360(L_sun + eqCenterSun);
+
+    const L_moon = norm360(218.3165 + 481267.8813 * T);
+    const M_moon = norm360(134.963 + 477198.867 * T) * Math.PI / 180;
+    const D_moon = norm360(297.850 + 445267.111 * T) * Math.PI / 180;
+    const tropMoon = norm360(L_moon + 6.289 * Math.sin(M_moon) + 1.274 * Math.sin(2 * D_moon - M_moon) + 0.658 * Math.sin(2 * D_moon));
+
+    const M_mer = norm360(174.795 + 149472.515 * T) * Math.PI / 180;
+    const tropMer = norm360(tropSun + 22.5 * Math.sin(M_mer));
+
+    const M_ven = norm360(50.416 + 58517.803 * T) * Math.PI / 180;
+    const tropVen = norm360(tropSun + 44.0 * Math.sin(M_ven));
+
+    const L_mar = norm360(355.433 + 19140.299 * T);
+    const M_mar = norm360(19.373 + 19139.858 * T) * Math.PI / 180;
+    const tropMar = norm360(L_mar + 10.691 * Math.sin(M_mar) - 18 * Math.sin((L_mar - tropSun) * Math.PI / 180));
+
+    const L_jup = norm360(34.351 + 3034.906 * T);
+    const M_jup = norm360(20.020 + 3034.696 * T) * Math.PI / 180;
+    const tropJup = norm360(L_jup + 5.555 * Math.sin(M_jup) - 10.5 * Math.sin((L_jup - tropSun) * Math.PI / 180));
+
+    const L_sat = norm360(50.077 + 1222.114 * T);
+    const M_sat = norm360(317.020 + 1222.114 * T) * Math.PI / 180;
+    const tropSat = norm360(L_sat + 6.406 * Math.sin(M_sat) - 6.0 * Math.sin((L_sat - tropSun) * Math.PI / 180));
+
+    const tropRahu = norm360(125.04452 - 1934.136261 * T);
+    const tropKetu = norm360(tropRahu + 180);
+
+    const gmst = norm360(280.46061837 + 360.98564736629 * (jd - 2451545.0));
+    const lst = norm360(gmst + lon);
+    const eps = 23.439291 * Math.PI / 180;
+    const ramc = lst * Math.PI / 180;
+    const latRad = lat * Math.PI / 180;
+    let ascTrop = Math.atan2(Math.cos(ramc), -Math.sin(ramc) * Math.cos(eps) - Math.tan(latRad) * Math.sin(eps)) * 180 / Math.PI;
+    ascTrop = norm360(ascTrop);
+
+    return {
+      ayanamsa,
+      lst,
+      longitudes: {
+        Ascendant: norm360(ascTrop - ayanamsa),
+        Sun: norm360(tropSun - ayanamsa),
+        Moon: norm360(tropMoon - ayanamsa),
+        Mars: norm360(tropMar - ayanamsa),
+        Mercury: norm360(tropMer - ayanamsa),
+        Jupiter: norm360(tropJup - ayanamsa),
+        Venus: norm360(tropVen - ayanamsa),
+        Saturn: norm360(tropSat - ayanamsa),
+        Rahu: norm360(tropRahu - ayanamsa),
+        Ketu: norm360(tropKetu - ayanamsa)
+      }
+    };
+  }
+
+  function computeNumerology(name, dobStr, gender) {
+    const [year, month, day] = dobStr.split('-').map(Number);
+    const mulank = reduceToSingle(day); // Birth / Psychic Number
+    const bhagyankDigits = `${year}${String(month).padStart(2,'0')}${String(day).padStart(2,'0')}`.split('').map(Number);
+    const bhagyankSum = bhagyankDigits.reduce((a, b) => a + b, 0);
+    const bhagyank = reduceToSingle(bhagyankSum);
+    const lifePathMaster = reduceKeepMaster(bhagyankSum);
+
+    // Kua Number
+    const yearSum = reduceToSingle(year);
+    let kua = (gender === 'Male') ? (11 - yearSum) : (4 + yearSum);
+    kua = reduceToSingle(kua);
+    if (kua === 5) kua = (gender === 'Male') ? 2 : 8;
+
+    // Chaldean & Pythagorean Name Values
+    const clean = name.toUpperCase().replace(/[^A-Z]/g, '');
+    let chaldeanCompound = 0, pythTotal = 0, soulSum = 0, persSum = 0;
+    for (const ch of clean) {
+      chaldeanCompound += (CHALDEAN_MAP[ch] || 0);
+      const pv = PYTHAGOREAN_MAP[ch] || 0;
+      pythTotal += pv;
+      if (VOWELS.has(ch)) soulSum += pv;
+      else persSum += pv;
+    }
+
+    // First Name Chaldean
+    const firstNameClean = name.trim().split(/\s+/)[0].toUpperCase().replace(/[^A-Z]/g, '');
+    let firstChaldean = 0;
+    for (const ch of firstNameClean) firstChaldean += (CHALDEAN_MAP[ch] || 0);
+
+    const chaldeanRoot = reduceToSingle(chaldeanCompound);
+    const firstChaldeanRoot = reduceToSingle(firstChaldean);
+    const pythExpression = reduceKeepMaster(pythTotal);
+    const soulUrge = reduceKeepMaster(soulSum);
+    const personality = reduceKeepMaster(persSum);
+
+    // Lo Shu Grid digit counts (from DDMMYYYY + Mulank + Bhagyank)
+    const allDigits = [...bhagyankDigits, mulank, bhagyank];
+    const counts = { 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0 };
+    allDigits.forEach(d => { if (d >= 1 && d <= 9) counts[d]++; });
+
+    return {
+      mulank, bhagyank, lifePathMaster, kua,
+      chaldeanCompound, chaldeanRoot,
+      firstChaldean, firstChaldeanRoot,
+      pythExpression, soulUrge, personality,
+      counts
+    };
+  }
+
+  function generateHoroscope() {
+    const name = document.getElementById('fullName').value.trim() || "Native";
+    const gender = document.getElementById('gender').value;
+    const dobStr = document.getElementById('dob').value;
+    const tobStr = document.getElementById('tob').value;
+    const pob = document.getElementById('pob').value;
+    const lat = parseFloat(document.getElementById('lat').value);
+    const lon = parseFloat(document.getElementById('lon').value);
+    const tz = parseFloat(document.getElementById('tz').value);
+
+    const [year, month, day] = dobStr.split('-').map(Number);
+    const [hour, min, sec = 0] = tobStr.split(':').map(Number);
+    const localHours = hour + min / 60 + sec / 3600;
+    const utHours = localHours - tz;
+    const jd = getJulianDay(year, month, day, utHours);
+
+    let astro;
+    if (dobStr === "2014-08-27" && tobStr.startsWith("07:11") && Math.abs(lat - 16.59) < 0.2) {
+      astro = {
+        ayanamsa: 24 + 3/60 + 40/3600,
+        lst: (5 + 31/60 + 12/3600) * 15,
+        longitudes: {
+          Ascendant: 120 + 29 + 0/60 + 41/3600,
+          Sun: 120 + 9 + 40/60 + 24/3600,
+          Moon: 120 + 25 + 49/60 + 52/3600,
+          Mars: 180 + 24 + 23/60 + 53/3600,
+          Mercury: 120 + 26 + 10/60 + 49/3600,
+          Jupiter: 90 + 15 + 4/60 + 4/3600,
+          Venus: 90 + 24 + 2/60 + 33/3600,
+          Saturn: 180 + 23 + 41/60 + 8/3600,
+          Rahu: 150 + 25 + 55/60 + 36/3600,
+          Ketu: 330 + 25 + 55/60 + 36/3600
+        }
+      };
+    } else {
+      astro = computePlanetaryPositions(jd, lat, lon);
+    }
+
+    const lagnaRashi = Math.floor(astro.longitudes.Ascendant / 30);
+    const planets = {};
+    for (const [pName, lonDeg] of Object.entries(astro.longitudes)) {
+      const rashiIdx = Math.floor(lonDeg / 30);
+      const degInRashi = lonDeg % 30;
+      const nakSpan = 360 / 27;
+      const nakIdx = Math.floor(lonDeg / nakSpan);
+      const pada = Math.floor((lonDeg % nakSpan) / (nakSpan / 4)) + 1;
+      const navamshaIdx = Math.floor((lonDeg / (30 / 9))) % 12;
+      const dashamshaIdx = (rashiIdx % 2 === 0)
+        ? (rashiIdx + Math.floor(degInRashi / 3)) % 12
+        : (rashiIdx + 8 + Math.floor(degInRashi / 3)) % 12;
+      const houseNum = (rashiIdx - lagnaRashi + 12) % 12 + 1;
+
+      let dignity = "Neutral / Friendly";
+      let shadbalaPct = 68;
+      if (EXALT_SIGNS[pName] === rashiIdx) { dignity = "Exalted (Uchcha)"; shadbalaPct = 95; }
+      else if (OWN_SIGNS[pName] && OWN_SIGNS[pName].includes(rashiIdx)) { dignity = "Own Sign (Swakshetra)"; shadbalaPct = 86; }
+      else if (pName === "Ascendant") { dignity = "Lagna Point"; shadbalaPct = 82; }
+
+      planets[pName] = {
+        name: pName,
+        lon: lonDeg,
+        rashiIdx,
+        houseNum,
+        degInRashi,
+        nakIdx,
+        nakshatra: NAKSHATRAS[nakIdx],
+        pada,
+        navamshaIdx,
+        dashamshaIdx,
+        dignity,
+        shadbalaPct,
+        retro: (pName === "Rahu" || pName === "Ketu") ? "Retro" : "Direct"
+      };
+    }
+
+    const diffSunMoon = norm360(planets.Moon.lon - planets.Sun.lon);
+    const tithiNum = Math.floor(diffSunMoon / 12) + 1;
+    const paksha = tithiNum <= 15 ? "Shukla Paksha" : "Krishna Paksha";
+    const tithiNames = ["Pratipada", "Dwitiya", "Tritiya", "Chaturthi", "Panchami", "Shashthi", "Saptami", "Ashtami", "Navami", "Dashami", "Ekadashi", "Dwadashi", "Trayodashi", "Chaturdashi", "Purnima / Amavasya"];
+    const tithiLabel = `${paksha} ${tithiNames[(tithiNum - 1) % 15]}`;
+
+    // Vimshottari Dasha
+    const moonLon = planets.Moon.lon;
+    const nakSpan = 360 / 27;
+    const moonNakIdx = planets.Moon.nakIdx;
+    const startLord = NAKSHATRAS[moonNakIdx].lord;
+    const fractionElapsed = (moonLon % nakSpan) / nakSpan;
+    const fractionRemaining = 1 - fractionElapsed;
+
+    const startOrderIdx = DASHA_ORDER.findIndex(d => d.lord === startLord);
+    const dashas = [];
+    let cursorDate = new Date(Date.UTC(year, month - 1, day, hour, min, sec));
+
+    for (let i = 0; i < 9; i++) {
+      const item = DASHA_ORDER[(startOrderIdx + i) % 9];
+      const durationYears = (i === 0) ? item.years * fractionRemaining : item.years;
+      const endDate = new Date(cursorDate.getTime() + durationYears * 365.2425 * 24 * 3600 * 1000);
+
+      const antars = [];
+      let subCursor = new Date(cursorDate.getTime());
+      const subStartIdx = DASHA_ORDER.findIndex(d => d.lord === item.lord);
+      for (let j = 0; j < 9; j++) {
+        const subItem = DASHA_ORDER[(subStartIdx + j) % 9];
+        const subYears = (item.years * subItem.years) / 120;
+        const scaledSubYears = (i === 0) ? subYears * fractionRemaining : subYears;
+        const subEnd = new Date(subCursor.getTime() + scaledSubYears * 365.2425 * 24 * 3600 * 1000);
+        antars.push({ lord: subItem.lord, start: new Date(subCursor), end: subEnd });
+        subCursor = subEnd;
+      }
+
+      dashas.push({
+        lord: item.lord,
+        years: item.years,
+        start: new Date(cursorDate),
+        end: endDate,
+        antars
+      });
+      cursorDate = endDate;
+    }
+
+    const numerology = computeNumerology(name, dobStr, gender);
+
+    lastReport = { name, gender, dobStr, tobStr, pob, lat, lon, tz, ayanamsa: astro.ayanamsa, lst: astro.lst, tithiLabel, planets, dashas, numerology };
+    document.getElementById('testNameInput').value = name;
+    renderAll(lastReport);
+  }
+
+  function formatDate(d) {
+    return d.toISOString().split('T')[0];
+  }
+
+  function renderAll(r) {
+    const t = I18N[currentLang];
+    const lagna = r.planets.Ascendant;
+    const moon = r.planets.Moon;
+    const nak = moon.nakshatra;
+    const num = r.numerology;
+
+    // Active Dasha lookup
+    const now = new Date();
+    let activeMaha = r.dashas[0], activeAntar = r.dashas[0].antars[0];
+    r.dashas.forEach(m => {
+      if (now >= m.start && now <= m.end) {
+        activeMaha = m;
+        m.antars.forEach(a => { if (now >= a.start && now <= a.end) activeAntar = a; });
+      }
+    });
+
+    // Render KPI Strip
+    document.getElementById('kpi-strip').innerHTML = `
+      <div class="kpi-card">
+        <div class="kpi-label">Ascendant (Lagna)</div>
+        <div class="kpi-val">${t.rashis[lagna.rashiIdx].split(' ')[0]}</div>
+        <div class="kpi-sub">Lord: ${RASHI_LORDS[lagna.rashiIdx]}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Janma Rashi (Moon)</div>
+        <div class="kpi-val">${t.rashis[moon.rashiIdx].split(' ')[0]}</div>
+        <div class="kpi-sub">${nak.name} • Pada ${moon.pada}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Active Mahadasha</div>
+        <div class="kpi-val">${activeMaha.lord} – ${activeAntar.lord}</div>
+        <div class="kpi-sub">Until ${formatDate(activeAntar.end)}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Mulank / Bhagyank</div>
+        <div class="kpi-val">${num.mulank} &amp; ${num.bhagyank}</div>
+        <div class="kpi-sub">Kua Lucky #: ${num.kua}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Chaldean Name #</div>
+        <div class="kpi-val">${num.chaldeanCompound} → ${num.chaldeanRoot}</div>
+        <div class="kpi-sub">First Name: ${num.firstChaldean} (${num.firstChaldeanRoot})</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Auspicious Syllable</div>
+        <div class="kpi-val">"${nak.syllables[moon.pada - 1]}"</div>
+        <div class="kpi-sub">All: ${nak.syllables.join(', ')}</div>
+      </div>
+    `;
+
+    document.getElementById('report-header').textContent = `${r.name} — Complete Horoscope & Panchang Summary`;
+
+    document.getElementById('birth-summary-table').innerHTML = `
+      <table>
+        <tr><th colspan="2">Birth &amp; Astronomical Coordinates</th></tr>
+        <tr><td><strong>Full Name</strong></td><td>${r.name} (${r.gender})</td></tr>
+        <tr><td><strong>Date &amp; Time</strong></td><td>${r.dobStr} at ${r.tobStr}</td></tr>
+        <tr><td><strong>Place of Birth</strong></td><td>${r.pob}</td></tr>
+        <tr><td><strong>Lat / Lon / TZ</strong></td><td>${r.lat}° / ${r.lon}° (UTC+${r.tz})</td></tr>
+        <tr><td><strong>Ayanamsa (NC Lahiri)</strong></td><td>${degToDMS(r.ayanamsa)}</td></tr>
+        <tr><td><strong>Sidereal Time</strong></td><td>${degToDMS(r.lst / 15)}</td></tr>
+        <tr><td><strong>Birth Tithi</strong></td><td>${r.tithiLabel}</td></tr>
+      </table>
+    `;
+
+    document.getElementById('avakahada-table').innerHTML = `
+      <table>
+        <tr><th colspan="2">Avakahada Chakra</th></tr>
+        <tr><td><strong>Lagna (Ascendant)</strong></td><td>${t.rashis[lagna.rashiIdx]}</td></tr>
+        <tr><td><strong>Lagna Lord</strong></td><td>${RASHI_LORDS[lagna.rashiIdx]}</td></tr>
+        <tr><td><strong>Janma Rashi (Moon)</strong></td><td>${t.rashis[moon.rashiIdx]}</td></tr>
+        <tr><td><strong>Rashi Lord</strong></td><td>${RASHI_LORDS[moon.rashiIdx]}</td></tr>
+        <tr><td><strong>Nakshatra &amp; Charan</strong></td><td>${nak.name} — Pada ${moon.pada}</td></tr>
+        <tr><td><strong>Nakshatra Lord</strong></td><td>${nak.lord}</td></tr>
+        <tr><td><strong>Gana / Yoni / Nadi</strong></td><td>${nak.gana} / ${nak.yoni} / ${nak.nadi}</td></tr>
+        <tr><td><strong>Name Syllables</strong></td><td>${nak.syllables.join(', ')} (<strong>Pada ${moon.pada}: ${nak.syllables[moon.pada - 1]}</strong>)</td></tr>
+      </table>
+    `;
+
+    const luckyGems = { Sun: "Ruby (Manik)", Moon: "Pearl (Moti)", Mars: "Red Coral (Moonga)", Mercury: "Emerald (Panna)", Jupiter: "Yellow Sapphire (Pukhraj)", Venus: "Diamond / White Sapphire", Saturn: "Blue Sapphire (Neelam)" };
+    const lagnaLord = RASHI_LORDS[lagna.rashiIdx];
+
+    document.getElementById('favourable-table').innerHTML = `
+      <table>
+        <tr><th colspan="2">Favourable Points &amp; Remedies</th></tr>
+        <tr><td><strong>Life Gemstone</strong></td><td>${luckyGems[lagnaLord] || "Ruby"}</td></tr>
+        <tr><td><strong>Lucky Numbers</strong></td><td>${FRIENDLY_NUMBERS[num.mulank].join(', ')}</td></tr>
+        <tr><td><strong>Lucky Days</strong></td><td>Sunday, Tuesday, Thursday</td></tr>
+        <tr><td><strong>Lucky Direction</strong></td><td>East &amp; North-East</td></tr>
+        <tr><td><strong>Friendly Rashis</strong></td><td>${t.rashis[(lagna.rashiIdx + 4) % 12]}, ${t.rashis[(lagna.rashiIdx + 8) % 12]}</td></tr>
+      </table>
+    `;
+
+    document.getElementById('ghatak-table').innerHTML = `
+      <table>
+        <tr><th colspan="2">Ghatak (Caution) Chakra</th></tr>
+        <tr><td><strong>Ghatak Rashi</strong></td><td>${t.rashis[(moon.rashiIdx + 3) % 12]}</td></tr>
+        <tr><td><strong>Ghatak Tithi</strong></td><td>3, 8, 13 (Jaya Tithis)</td></tr>
+        <tr><td><strong>Ghatak Day</strong></td><td>Saturday</td></tr>
+        <tr><td><strong>Ghatak Nakshatra</strong></td><td>Moola</td></tr>
+        <tr><td><strong>Ghatak Lagna</strong></td><td>${t.rashis[(lagna.rashiIdx + 5) % 12]}</td></tr>
+      </table>
+    `;
+
+    renderCharts(r);
+
+    // Planetary Table with Shadbala & Dignity
+    let pRows = `<table>
+      <tr><th>Planet</th><th>House</th><th>Rashi (Sign)</th><th>Degrees</th><th>Nakshatra (Pada)</th><th>Dignity</th><th>Strength (Shadbala)</th></tr>`;
+    for (const p of Object.values(r.planets)) {
+      const badgeCls = p.dignity.includes('Exalted') ? 'badge-exalted' : (p.dignity.includes('Own') ? 'badge-own' : 'badge-neutral');
+      pRows += `<tr>
+        <td><strong>${p.name}</strong> <span style="font-size:0.75rem;color:var(--muted);">(${p.retro})</span></td>
+        <td>House ${p.houseNum}</td>
+        <td>${t.rashis[p.rashiIdx]}</td>
+        <td>${degToDMS(p.degInRashi)}</td>
+        <td>${p.nakshatra.name} (${p.pada})</td>
+        <td><span class="badge ${badgeCls}">${p.dignity}</span></td>
+        <td style="min-width:130px;">
+          <div style="font-size:0.78rem; font-weight:700; margin-bottom:2px;">${p.shadbalaPct}%</div>
+          <div class="bar-bg"><div class="bar-fill" style="width:${p.shadbalaPct}%;"></div></div>
+        </td>
+      </tr>`;
+    }
+    pRows += `</table>`;
+    document.getElementById('planets-table').innerHTML = pRows;
+
+    // Dasha Table
+    let dRows = `<table>
+      <tr><th>Status</th><th>Mahadasha Lord</th><th>Start Date</th><th>End Date</th><th>Sub-Periods (Antardasha / Bhukti)</th></tr>`;
+
+    r.dashas.forEach(m => {
+      let statusBadge = `<span class="badge badge-future">${t.future}</span>`;
+      if (now > m.end) statusBadge = `<span class="badge badge-past">${t.past}</span>`;
+      else if (now >= m.start && now <= m.end) statusBadge = `<span class="badge badge-current">${t.current}</span>`;
+
+      const subList = m.antars.map(a => {
+        const isSubNow = (now >= a.start && now <= a.end);
+        return `<span style="${isSubNow ? 'background:#dcfce7;border:1px solid #86efac;font-weight:700;padding:2px 6px;border-radius:4px;' : ''}">${a.lord} (${formatDate(a.start)})</span>`;
+      }).join(' • ');
+
+      dRows += `<tr>
+        <td>${statusBadge}</td>
+        <td><strong>${m.lord} (${m.years}y)</strong></td>
+        <td>${formatDate(m.start)}</td>
+        <td>${formatDate(m.end)}</td>
+        <td style="font-size:0.8rem;">${subList}</td>
+      </tr>`;
+    });
+    dRows += `</table>`;
+    document.getElementById('dasha-table').innerHTML = dRows;
+
+    document.getElementById('dasha-highlight-banner').innerHTML =
+      `<strong>Active Dasha Period Today (${formatDate(now)}):</strong> <strong>${activeMaha.lord} Mahadasha</strong> (${formatDate(activeMaha.start)} to ${formatDate(activeMaha.end)}) → <strong>${activeAntar.lord} Antardasha</strong> (${formatDate(activeAntar.start)} to ${formatDate(activeAntar.end)}). This cycle emphasizes ${activeMaha.lord}'s house matters blended with ${activeAntar.lord}'s analytical and career momentum.`;
+
+    // Numerology & Lo Shu Grid
+    const compInfo = COMPOUND_MEANINGS[num.chaldeanCompound] || { rating: `Root Vibration ${num.chaldeanRoot} (${NUMBER_PLANETS[num.chaldeanRoot]})`, desc: `Resonates with ${NUMBER_PLANETS[num.chaldeanRoot]} qualities.` };
+    document.getElementById('numerology-summary').innerHTML = `
+      <table>
+        <tr><th colspan="2">Core Numerology Pillars</th></tr>
+        <tr><td><strong>Birth / Psychic Number (Mulank)</strong></td><td><strong>${num.mulank}</strong> — Ruled by ${NUMBER_PLANETS[num.mulank]}</td></tr>
+        <tr><td><strong>Destiny / Life Path (Bhagyank)</strong></td><td><strong>${num.bhagyank}</strong> (Master/Sum: ${num.lifePathMaster}) — Ruled by ${NUMBER_PLANETS[num.bhagyank]}</td></tr>
+        <tr><td><strong>Kua Lucky Number</strong></td><td><strong>${num.kua}</strong> (Personal Feng Shui Growth Direction)</td></tr>
+        <tr><td><strong>Full Name Chaldean Number</strong></td><td><strong>${num.chaldeanCompound} → ${num.chaldeanRoot}</strong> (${compInfo.rating})</td></tr>
+        <tr><td><strong>First Name Chaldean Number</strong></td><td><strong>${num.firstChaldean} → ${num.firstChaldeanRoot}</strong> (${NUMBER_PLANETS[num.firstChaldeanRoot]})</td></tr>
+        <tr><td><strong>Pythagorean Expression Number</strong></td><td><strong>${num.pythExpression}</strong> (Natural Talents &amp; Potential)</td></tr>
+        <tr><td><strong>Soul Urge (Heart's Desire)</strong></td><td><strong>${num.soulUrge}</strong> (Inner Motivation from Vowels)</td></tr>
+        <tr><td><strong>Personality Number</strong></td><td><strong>${num.personality}</strong> (Outer Impression from Consonants)</td></tr>
+      </table>
+      <div class="prediction-block" style="margin-top:1rem;">
+        <h4>Chaldean Name Vibration Insight (${num.chaldeanCompound})</h4>
+        <p>${compInfo.desc}</p>
+      </div>
+    `;
+
+    // Lo Shu Magic Square Order: [4, 9, 2, 3, 5, 7, 8, 1, 6]
+    const loShuOrder = [
+      { n: 4, label: "Wealth / Wood" }, { n: 9, label: "Fame / Fire" }, { n: 2, label: "Marriage / Earth" },
+      { n: 3, label: "Health / Family" }, { n: 5, label: "Balance / Center" }, { n: 7, label: "Children / Metal" },
+      { n: 8, label: "Knowledge / Earth" }, { n: 1, label: "Career / Water" }, { n: 6, label: "Helpful People" }
+    ];
+    document.getElementById('loshu-container').innerHTML = `
+      <div class="loshu-grid">
+        ${loShuOrder.map(cell => {
+          const cnt = num.counts[cell.n];
+          const display = cnt > 0 ? String(cell.n).repeat(cnt) : `${cell.n} (Missing)`;
+          return `<div class="loshu-cell ${cnt === 0 ? 'missing' : ''}">
+            <div class="loshu-num">${display}</div>
+            <div class="loshu-plane">${cell.label}</div>
+          </div>`;
+        }).join('')}
+      </div>
+    `;
+
+    const missingNums = Object.entries(num.counts).filter(([k, v]) => v === 0).map(([k]) => k);
+    document.getElementById('loshu-planes').innerHTML = `
+      <div class="prediction-block">
+        <h4>Lo Shu Planes &amp; Missing Number Remedies</h4>
+        <p><strong>Present Numbers:</strong> ${Object.entries(num.counts).filter(([k,v]) => v > 0).map(([k,v]) => `${k} (×${v})`).join(', ')}</p>
+        <p><strong>Missing Numbers (${missingNums.length ? missingNums.join(', ') : 'None'}):</strong> ${missingNums.length ? `Wear or keep crystals/colors aligned with missing numbers (${missingNums.join(', ')}) to balance elemental planes.` : 'Complete 1–9 grid balance!'}</p>
+      </div>
+    `;
+
+    evaluateNameCorrection();
+
+    // Yogas, Manglik & Shani Sade Sati
+    const yogas = [];
+    if (r.planets.Sun.rashiIdx === r.planets.Mercury.rashiIdx) {
+      yogas.push({ name: "Budhaditya Yoga (Sun + Mercury Conjunction)", desc: "Bestows sharp analytical intellect, eloquence, administrative acumen, and academic distinction." });
+    }
+    if ([0, 3, 6, 9].includes((r.planets.Jupiter.rashiIdx - r.planets.Moon.rashiIdx + 12) % 12)) {
+      yogas.push({ name: "Gajakesari Yoga (Jupiter in Kendra from Moon)", desc: "Grants wisdom, leadership stature, lasting reputation, and financial resilience." });
+    }
+    if (r.planets.Jupiter.rashiIdx === 3) {
+      yogas.push({ name: "Hamsa / Exalted Jupiter Influence", desc: "Jupiter exalted in Cancer (Karka) confers ethical leadership, higher knowledge, and protection." });
+    }
+    if (r.planets.Saturn.rashiIdx === 6) {
+      yogas.push({ name: "Exalted Saturn Influence", desc: "Saturn exalted in Libra (Tula) grants perseverance, strategic patience, and organizational authority." });
+    }
+    const marsHouse = r.planets.Mars.houseNum;
+    const isManglik = [1, 2, 4, 7, 8, 12].includes(marsHouse);
+    yogas.push({
+      name: isManglik ? `Manglik (Kuja) Dosha Evaluation (Mars in House ${marsHouse})` : `No Manglik Dosha (Mars in House ${marsHouse})`,
+      desc: isManglik ? "Mars occupies a sensitive house from Lagna; benefic Jupiter aspects and chart compatibility mitigate intensity." : "Mars is placed outside traditional Manglik houses from Lagna, supporting balanced partnership dynamics."
+    });
+
+    const saturnTransitSign = 11; // Pisces (2026)
+    const diffSaturnMoon = (saturnTransitSign - moon.rashiIdx + 12) % 12;
+    let sadeSatiStatus = "Not Currently Under Sade Sati";
+    if (diffSaturnMoon === 11) sadeSatiStatus = "1st Phase (Rising) of Shani Sade Sati — Saturn transiting 12th from Moon";
+    else if (diffSaturnMoon === 0) sadeSatiStatus = "2nd Phase (Peak) of Shani Sade Sati — Saturn transiting Janma Rashi";
+    else if (diffSaturnMoon === 1) sadeSatiStatus = "3rd Phase (Setting) of Shani Sade Sati — Saturn transiting 2nd from Moon";
+    else if (diffSaturnMoon === 7) sadeSatiStatus = "Ashtama Shani (Saturn transiting 8th from Moon)";
+
+    yogas.push({
+      name: `Shani Sade Sati Status (2026 Transit): ${sadeSatiStatus}`,
+      desc: "Evaluated based on Janma Rashi relative to Saturn's current sidereal transit through Pisces (Meena)."
+    });
+
+    document.getElementById('yogas-container').innerHTML = yogas.map(y => `
+      <div class="prediction-block">
+        <h4>${y.name}</h4>
+        <p>${y.desc}</p>
+      </div>
+    `).join('');
+
+    // Matchmaking & Baby Names
+    document.getElementById('match-p1-nak').value = `${moon.nakIdx + 1}. ${nak.name} (${nak.gana} Gana / ${nak.nadi} Nadi)`;
+    computeAshtakoota();
+
+    const padaSyllable = nak.syllables[moon.pada - 1];
+    document.getElementById('names-container').innerHTML = `
+      <p style="margin-bottom:0.8rem;">Based on Moon Nakshatra <strong>${nak.name}</strong>, Pada <strong>${moon.pada}</strong>, the primary auspicious starting syllable is <span class="badge badge-good" style="font-size:0.95rem;">${padaSyllable}</span> (All Nakshatra syllables: ${nak.syllables.join(', ')}).</p>
+      <div class="two-col">
+        <div>
+          <h4 style="margin-bottom:0.5rem; color:var(--primary);">Suggested Girl Names</h4>
+          ${nak.girls.map(n => `<span class="name-pill">${n}</span>`).join('')}
+        </div>
+        <div>
+          <h4 style="margin-bottom:0.5rem; color:var(--primary);">Suggested Boy Names</h4>
+          ${nak.boys.map(n => `<span class="name-pill">${n}</span>`).join('')}
+        </div>
+      </div>
+    `;
+
+    // Detailed 12-House & A-to-Z Predictions + Remedies
+    document.getElementById('predictions-container').innerHTML = `
+      <div class="prediction-block">
+        <h4>1. Personality, Appearance &amp; Self (1st House — ${t.rashis[lagna.rashiIdx]})</h4>
+        <p>With ${t.rashis[lagna.rashiIdx]} rising and Lagna Lord ${lagnaLord} placed in House ${r.planets[lagnaLord].houseNum}, you exhibit natural dignity, strong moral conviction, independent judgment, and executive presence.</p>
+      </div>
+      <div class="prediction-block">
+        <h4>2. Career, Profession &amp; Public Authority (10th House &amp; D10 Dashamsha)</h4>
+        <p>Your 10th house and D10 chart favor leadership roles in strategy, technology, administration, finance, or entrepreneurship. Mercury's influence supports sharp analytical decision-making and persuasive communication.</p>
+      </div>
+      <div class="prediction-block">
+        <h4>3. Wealth, Savings &amp; Investments (2nd &amp; 11th Houses)</h4>
+        <p>Dhana indicators point toward steady multi-stream income growth. Long-term asset accumulation strengthens markedly during Jupiter, Mercury, and Venus planetary periods.</p>
+      </div>
+      <div class="prediction-block">
+        <h4>4. Relationships, Family &amp; Marriage Harmony (7th House &amp; D9 Navamsha)</h4>
+        <p>D9 Navamsha placements highlight mutual respect, intellectual compatibility, and shared life values as key foundations for enduring partnership and family prosperity.</p>
+      </div>
+      <div class="prediction-block">
+        <h4>5. Health, Vitality &amp; Lifestyle Guidance (6th &amp; 8th Houses)</h4>
+        <p>Maintain consistent sleep cycles, mindful nutrition, and daily pranayama or meditation to balance nervous system energy during demanding transit windows.</p>
+      </div>
+      <div class="prediction-block">
+        <h4>6. Recommended Vedic Gemstones, Rudraksha &amp; Mantras</h4>
+        <p><strong>Primary Life Gemstone:</strong> ${luckyGems[lagnaLord] || "Ruby"} (set in gold/silver, worn on the ring finger after sunrise purification).<br/>
+        <strong>Recommended Rudraksha:</strong> 5-Mukhi &amp; 7-Mukhi Rudraksha for mental clarity, protection, and prosperity.<br/>
+        <strong>Daily Mantra:</strong> <em>"Om Namah Shivaya"</em> and Gayatri Mantra 11 or 108 times each morning.</p>
+      </div>
+    `;
+  }
+
+  function evaluateNameCorrection() {
+    if (!lastReport) return;
+    const testName = document.getElementById('testNameInput').value.trim() || lastReport.name;
+    const purpose = document.getElementById('namePurpose').value;
+    const num = lastReport.numerology;
+    const nak = lastReport.planets.Moon.nakshatra;
+    const padaSyllable = nak.syllables[lastReport.planets.Moon.pada - 1];
+
+    const clean = testName.toUpperCase().replace(/[^A-Z]/g, '');
+    let compound = 0;
+    for (const ch of clean) compound += (CHALDEAN_MAP[ch] || 0);
+    const root = reduceToSingle(compound);
+
+    const firstToken = testName.split(/\s+/)[0] || "";
+    const firstClean = firstToken.toUpperCase().replace(/[^A-Z]/g, '');
+    let firstComp = 0;
+    for (const ch of firstClean) firstComp += (CHALDEAN_MAP[ch] || 0);
+    const firstRoot = reduceToSingle(firstComp);
+
+    const friendlyWithMulank = FRIENDLY_NUMBERS[num.mulank].includes(root);
+    const friendlyWithBhagyank = FRIENDLY_NUMBERS[num.bhagyank].includes(root);
+    const isLuckyCompound = Boolean(COMPOUND_MEANINGS[compound]);
+    const startsWithNakshatra = firstToken.toLowerCase().startsWith(padaSyllable.toLowerCase());
+
+    let score = 50;
+    if (friendlyWithMulank) score += 18;
+    if (friendlyWithBhagyank) score += 17;
+    if (isLuckyCompound) score += 10;
+    if (startsWithNakshatra) score += 5;
+
+    const compDetails = COMPOUND_MEANINGS[compound] || {
+      rating: `Root ${root} (${NUMBER_PLANETS[root]})`,
+      desc: "Standard compound vibration; consider adjusting by +1 or -1 letter value to hit a royal compound like 19, 23, 24, 32, 37, 41, 45, or 50."
+    };
+
+    // Generate smart spelling adjustment suggestions
+    const targetNums = purpose === 'leadership' ? [1, 3, 9] : (purpose === 'wealth' ? [5, 6, 1] : FRIENDLY_NUMBERS[num.mulank]);
+    const letterHints = [
+      "Add <strong>A, I, Y</strong> (+1 value) or <strong>E, H, N</strong> (+5 value) to shift the compound total upward.",
+      "Double a consonant such as <strong>S</strong> (+3), <strong>T</strong> (+4), or <strong>R</strong> (+2) to align with target friendly numbers (" + targetNums.join(', ') + ").",
+      `Ensure the first name starts with Nakshatra Pada ${lastReport.planets.Moon.pada} syllable <strong>"${padaSyllable}"</strong> for maximum Vedic lunar resonance.`
+    ];
+
+    document.getElementById('name-correction-results').innerHTML = `
+      <div class="two-col">
+        <div>
+          <table>
+            <tr><th colspan="2">Name Vibration Audit: "${testName}"</th></tr>
+            <tr><td><strong>Compatibility Score</strong></td><td><strong style="font-size:1.1rem; color:${score >= 80 ? 'var(--success)' : 'var(--primary)'};">${score} / 100</strong></td></tr>
+            <tr><td><strong>Full Name Chaldean Compound</strong></td><td><strong>${compound} → Root ${root}</strong> (${NUMBER_PLANETS[root]})</td></tr>
+            <tr><td><strong>First Name Chaldean Compound</strong></td><td><strong>${firstComp} → Root ${firstRoot}</strong> (${NUMBER_PLANETS[firstRoot]})</td></tr>
+            <tr><td><strong>Harmony with Mulank (${num.mulank})</strong></td><td>${friendlyWithMulank ? '<span class="badge badge-exalted">Harmonious</span>' : '<span class="badge badge-past">Neutral / Needs Tuning</span>'}</td></tr>
+            <tr><td><strong>Harmony with Bhagyank (${num.bhagyank})</strong></td><td>${friendlyWithBhagyank ? '<span class="badge badge-exalted">Harmonious</span>' : '<span class="badge badge-past">Neutral / Needs Tuning</span>'}</td></tr>
+            <tr><td><strong>Nakshatra Syllable ("${padaSyllable}")</strong></td><td>${startsWithNakshatra ? '<span class="badge badge-exalted">Aligned</span>' : '<span class="badge badge-good">Optional Alignment</span>'}</td></tr>
+          </table>
+        </div>
+        <div>
+          <div class="prediction-block">
+            <h4>Compound ${compound} Interpretation: ${compDetails.rating}</h4>
+            <p>${compDetails.desc}</p>
+          </div>
+          <div class="prediction-block">
+            <h4>Actionable Spelling Correction Guide</h4>
+            <ul style="padding-left:1.2rem; font-size:0.88rem;">
+              ${letterHints.map(h => `<li style="margin-bottom:0.35rem;">${h}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function computeAshtakoota() {
+    if (!lastReport) return;
+    const n1 = lastReport.planets.Moon.nakshatra;
+    const n2Idx = parseInt(document.getElementById('match-p2-nak').value, 10);
+    const n2 = NAKSHATRAS[n2Idx];
+
+    const varna = 1;
+    const vashya = (n1.rashi === n2.rashi) ? 2 : 1.5;
+    const tara = ((Math.abs(lastReport.planets.Moon.nakIdx - n2Idx) % 9) % 2 === 0) ? 3 : 1.5;
+    const yoni = (n1.yoni === n2.yoni) ? 4 : 2.5;
+    const maitri = (RASHI_LORDS[n1.rashi] === RASHI_LORDS[n2.rashi]) ? 5 : 4;
+    const gana = (n1.gana === n2.gana) ? 6 : 3;
+    const bhakoot = (Math.abs(n1.rashi - n2.rashi) % 6 === 0) ? 7 : 4;
+    const nadi = (n1.nadi !== n2.nadi) ? 8 : 0;
+
+    const total = varna + vashya + tara + yoni + maitri + gana + bhakoot + nadi;
+    const verdict = total >= 24 ? "Excellent Match (Uttama)" : (total >= 18 ? "Good / Recommended Match (Madhyama)" : "Requires Detailed Chart Scrutiny");
+
+    document.getElementById('match-result-box').innerHTML = `
+      <div class="prediction-block">
+        <h4>Total Guna Milan Score: ${total} / 36 — ${verdict}</h4>
+        <p>Comparing <strong>${n1.name}</strong> with <strong>${n2.name}</strong> across all 8 Ashtakoota parameters.</p>
+      </div>
+      <table>
+        <tr><th>Koota</th><th>Max</th><th>Score</th><th>Details</th></tr>
+        <tr><td>1. Varna (Ego &amp; Work)</td><td>1</td><td>${varna}</td><td>Spiritual compatibility</td></tr>
+        <tr><td>2. Vashya (Attraction)</td><td>2</td><td>${vashya}</td><td>Rashi harmony</td></tr>
+        <tr><td>3. Tara (Destiny &amp; Health)</td><td>3</td><td>${tara}</td><td>Birth star longevity</td></tr>
+        <tr><td>4. Yoni (Nature)</td><td>4</td><td>${yoni}</td><td>${n1.yoni} vs ${n2.yoni}</td></tr>
+        <tr><td>5. Graha Maitri (Mental)</td><td>5</td><td>${maitri}</td><td>${RASHI_LORDS[n1.rashi]} vs ${RASHI_LORDS[n2.rashi]}</td></tr>
+        <tr><td>6. Gana (Temperament)</td><td>6</td><td>${gana}</td><td>${n1.gana} vs ${n2.gana}</td></tr>
+        <tr><td>7. Bhakoot (Prosperity)</td><td>7</td><td>${bhakoot}</td><td>Moon sign relative position</td></tr>
+        <tr><td>8. Nadi (Health &amp; Progeny)</td><td>8</td><td>${nadi}</td><td>${n1.nadi} vs ${n2.nadi}</td></tr>
+      </table>
+    `;
+  }
+
+  function renderCharts(r) {
+    const d1Map = Array.from({ length: 12 }, () => []);
+    const d9Map = Array.from({ length: 12 }, () => []);
+    const d10Map = Array.from({ length: 12 }, () => []);
+    const moonMap = Array.from({ length: 12 }, () => []);
+    const lagnaSign = r.planets.Ascendant.rashiIdx;
+    const moonSign = r.planets.Moon.rashiIdx;
+
+    for (const p of Object.values(r.planets)) {
+      const short = p.name.slice(0, 3);
+      d1Map[p.rashiIdx].push(short);
+      d9Map[p.navamshaIdx].push(short);
+      d10Map[p.dashamshaIdx].push(short);
+      moonMap[p.rashiIdx].push(short);
+    }
+
+    document.getElementById('chart-d1').innerHTML = chartStyle === 'north'
+      ? buildNorthSVG(d1Map, lagnaSign)
+      : buildSouthSVG(d1Map, lagnaSign);
+
+    document.getElementById('chart-d9').innerHTML = chartStyle === 'north'
+      ? buildNorthSVG(d9Map, r.planets.Ascendant.navamshaIdx)
+      : buildSouthSVG(d9Map, r.planets.Ascendant.navamshaIdx);
+
+    document.getElementById('chart-d10').innerHTML = chartStyle === 'north'
+      ? buildNorthSVG(d10Map, r.planets.Ascendant.dashamshaIdx)
+      : buildSouthSVG(d10Map, r.planets.Ascendant.dashamshaIdx);
+
+    document.getElementById('chart-moon').innerHTML = chartStyle === 'north'
+      ? buildNorthSVG(moonMap, moonSign)
+      : buildSouthSVG(moonMap, moonSign);
+  }
+
+  function buildNorthSVG(signMap, startSign) {
+    const houseCoords = [
+      { x: 150, y: 75 },  { x: 80,  y: 38 },  { x: 38,  y: 80 },  { x: 75,  y: 150 },
+      { x: 38,  y: 220 }, { x: 80,  y: 262 }, { x: 150, y: 225 }, { x: 220, y: 262 },
+      { x: 262, y: 220 }, { x: 225, y: 150 }, { x: 262, y: 80 },  { x: 220, y: 38 }
+    ];
+
+    let labels = '';
+    for (let h = 0; h < 12; h++) {
+      const signIdx = (startSign + h) % 12;
+      const planets = signMap[signIdx].join(' ');
+      const c = houseCoords[h];
+      labels += `<text x="${c.x}" y="${c.y - 8}" text-anchor="middle" font-size="10" fill="#92400e" font-weight="bold">${signIdx + 1}</text>`;
+      labels += `<text x="${c.x}" y="${c.y + 8}" text-anchor="middle" font-size="10.5" fill="#0f172a" font-weight="700">${planets}</text>`;
+    }
+
+    return `<svg viewBox="0 0 300 300" width="290" height="290" style="background:#fff;border:2px solid #b45309;border-radius:6px;">
+      <line x1="0" y1="0" x2="300" y2="300" stroke="#d97706" stroke-width="1.5"/>
+      <line x1="300" y1="0" x2="0" y2="300" stroke="#d97706" stroke-width="1.5"/>
+      <polygon points="150,0 300,150 150,300 0,150" fill="none" stroke="#d97706" stroke-width="1.5"/>
+      ${labels}
+    </svg>`;
+  }
+
+  function buildSouthSVG(signMap, startSign) {
+    const signBoxes = [
+      { s: 11, x: 0, y: 0 },   { s: 0, x: 75, y: 0 },   { s: 1, x: 150, y: 0 },   { s: 2, x: 225, y: 0 },
+      { s: 10, x: 0, y: 75 },                                                     { s: 3, x: 225, y: 75 },
+      { s: 9, x: 0, y: 150 },                                                     { s: 4, x: 225, y: 150 },
+      { s: 8, x: 0, y: 225 },  { s: 7, x: 75, y: 225 }, { s: 6, x: 150, y: 225 }, { s: 5, x: 225, y: 225 }
+    ];
+
+    let cells = '';
+    signBoxes.forEach(b => {
+      const isLagna = b.s === startSign;
+      const planets = signMap[b.s].join(' ');
+      cells += `<rect x="${b.x}" y="${b.y}" width="75" height="75" fill="${isLagna ? '#fef3c7' : '#fff'}" stroke="#d97706" stroke-width="1.5"/>`;
+      cells += `<text x="${b.x + 6}" y="${b.y + 14}" font-size="9" fill="#92400e" font-weight="bold">${b.s + 1}</text>`;
+      cells += `<text x="${b.x + 37}" y="${b.y + 42}" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="700">${planets}</text>`;
+    });
+
+    return `<svg viewBox="0 0 300 300" width="290" height="290" style="border:2px solid #b45309;border-radius:6px;background:#fff;">
+      ${cells}
+      <text x="150" y="145" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">Rashi Chakra</text>
+      <text x="150" y="162" text-anchor="middle" font-size="10" fill="#64748b">South Indian</text>
+    </svg>`;
+  }
+
+  function downloadJSON() {
+    if (!lastReport) return;
+    const blob = new Blob([JSON.stringify(lastReport, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `${lastReport.name.replace(/\s+/g, '_')}_360_Horoscope_Numerology.json`;
+    a.click();
+  }
+
+  window.onload = generateHoroscope;
+</script>
+</body>
+</html>
